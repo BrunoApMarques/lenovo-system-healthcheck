@@ -1,0 +1,22 @@
+{
+    "cpu": {
+        "usage_percent": 71.1,
+        "status": "alerta"
+    },
+    "memory": {
+        "used_percent": 83.4,
+        "status": "alerta"
+    },
+    "network": {
+        "reachable": true,
+        "status": "normal"
+    },
+    "process": {
+        "found": [
+            "python.exe"
+        ],
+        "missing": [],
+        "status": "normal"
+    },
+    "generated_at": "2025-11-18T23:22:48"
+}

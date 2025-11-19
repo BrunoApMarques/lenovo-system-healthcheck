@@ -1,0 +1,4 @@
+[2025-11-18 23:22:49] [ALERTA] CPU em 71.1% - status: ALERTA
+[2025-11-18 23:22:49] [ALERTA] Memória usada 83.4% - status: ALERTA
+[2025-11-18 23:22:49] [NORMAL] Rede OK - status: NORMAL
+[2025-11-18 23:22:50] [NORMAL] Processos críticos OK: ['python.exe'] | Faltando: [] - status: NORMAL
